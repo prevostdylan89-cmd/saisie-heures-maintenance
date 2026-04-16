@@ -1,0 +1,1 @@
+export const defaultTasks = ['Ponçage', 'Nettoyage', 'Peinture', 'Montage', 'Tente', 'Démontage', 'Réparation', 'Inspection'];
